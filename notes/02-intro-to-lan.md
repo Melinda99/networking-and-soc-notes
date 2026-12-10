@@ -1,6 +1,6 @@
 # Intro to LAN — Networking & Lab Notes
 
-Plain-English study notes and lab takeaways covering Local Area Networks (LANs), network topologies, subnetting basics, ARP, and DHCP as I build toward a **Tier 1 SOC Analyst** role.
+Study notes and lab takeaways covering Local Area Networks (LANs), network topologies, subnetting basics, ARP, and DHCP as I build toward a **Tier 1 SOC Analyst** role.
 
 ## 1. Local Area Networks (LANs) & Devices
 - **LAN (Local Area Network):** A private network inside a single physical location (such as a home, office, or school) where connected devices communicate locally and share resources.
